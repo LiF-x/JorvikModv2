@@ -19,7 +19,8 @@
   "license": "GPL-3.0-only",
   "distribution": "hostable",
   "dependencies": [
-    "LiF-x/ServerAutoloader"
+    "LiF-x/ServerAutoloader",
+    "LiF-x/ClientAutoloader"
   ],
   "loadOrderHint": 300,
   "objectTypeIds": {
