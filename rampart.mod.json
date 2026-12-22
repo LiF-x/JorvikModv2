@@ -22,7 +22,8 @@
     "LiF-x/ServerAutoloader"
   ],
   "incompatibleWith": [
-    "LiF-x/LogCart"
+    "LiF-x/LogCart",
+    "LiF-x/Church"
   ],
   "loadOrderHint": 300,
   "objectTypeIds": {
