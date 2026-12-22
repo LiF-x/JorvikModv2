@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "JorvikModv2",
   "name": "JorvikModv2",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "description": "JorvikMod v2 (LiFx Framework + yolauncher compatible). Creator: Odin one Eye; modified by Mjoed.",
   "authors": [
     "Odin one Eye",
@@ -20,6 +20,9 @@
   "distribution": "hostable",
   "dependencies": [
     "LiF-x/ServerAutoloader"
+  ],
+  "incompatibleWith": [
+    "LiF-x/LogCart"
   ],
   "loadOrderHint": 300,
   "objectTypeIds": {
