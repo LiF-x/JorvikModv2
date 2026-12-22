@@ -37,6 +37,7 @@ package JorvikMod2
     // ------------------------------------------------------------------------
     function JorvikMod2::setup()
     {
+        LiFx::registerCallback($LiFx::hooks::onDatablockLoad, RegisterCarryImages, JorvikMod2);
         echo("JorvikMod2 setup called!");
 
         LiFx::registerCallback($LiFx::hooks::onMaterialsLoad,   RegisterMaterials,   JorvikMod2);
@@ -44,6 +45,12 @@ package JorvikMod2
         LiFx::registerCallback($LiFx::hooks::onDatablockLoad,   RegisterDatablock,   JorvikMod2);
 
         $JorvikMod2::RulesBuffer = "";
+    }
+    // Movable object types' carried-object images, declared without ids so they stay out of
+    // the client's shared 40-id range (976-1015). Generated: see carryImages.cs.
+    function JorvikMod2::RegisterCarryImages()
+    {
+        LiFx::loadRecursivelyInFolder("yolauncher/modpack/mods/Jorvik2", "carryImages.cs");
     }
 
     function JorvikMod2::RegisterMaterials()
